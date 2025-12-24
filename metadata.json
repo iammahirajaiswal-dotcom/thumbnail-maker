@@ -1,0 +1,7 @@
+{
+  "name": "AI Thumbnail Maker Pro",
+  "description": "Create professional, scroll-stopping YouTube thumbnails using AI. Upload a headshot, add a title, and let Gemini 2.5 Flash Image craft your perfect 16:9 visual with cinematic depth and bold typography.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
